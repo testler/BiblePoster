@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Image Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Quote Image Generator</h1>
+            <p class="tagline">Create beautiful typographic quote images</p>
+        </header>
+
+        <div class="editor-panel">
+            <div class="controls">
+                <label for="sizePreset">Image Size</label>
+                <select id="sizePreset">
+                    <option value="1080x1350">Instagram Post (1080×1350)</option>
+                    <option value="1080x1920">Instagram Story (1080×1920)</option>
+                    <option value="1200x1600">Pinterest (1200×1600)</option>
+                    <option value="1200x630">Facebook/Twitter (1200×630)</option>
+                    <option value="800x800">Square (800×800)</option>
+                </select>
+            </div>
+
+            <div class="markup-help">
+                <strong>Line tags:</strong>
+                <code>[script]</code> script font
+                <code>[huge]</code> extra large
+                <code>[big]</code> large text
+                <code>[smallcaps]</code> small caps
+                <code>[italic]</code> italic
+                <code>[ref]</code> reference
+                <code>[branch]</code> bottom image
+                <span class="sep">|</span> Inline: <code>[big]WORD[/big]</code> <code>[script]phrase[/script]</code>. Blank lines add space.
+            </div>
+
+            <textarea id="quoteInput" spellcheck="false">[script] fear not[/script],
+
+[huge] FOR I AM[/huge]
+[huge] WITH YOU;[/huge]
+
+[smallcaps] WITH ALL YOUR
+
+[big] BE NOT
+[big] DISMAYED,
+
+[italic] for I am your God;
+
+[script] I will strengthen you,
+
+[big] I WILL HELP[/big]
+[big] YOU,[/big]
+
+[italic] I will uphold you with my righteous right hand.
+
+[ref] Isaiah 41:10
+[branch]</textarea>
+
+            <button id="downloadBtn" type="button">Download PNG</button>
+        </div>
+
+        <div class="preview-panel">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
